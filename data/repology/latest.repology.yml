@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: lazyssh
+  binname: lazyssh
+  visiblename: lazyssh
+  version: 0.3.0
+  origversion: 0.3.0-1
+  status: newest
+  summary: A terminal-based SSH manager inspired by lazydocker and k9s
+  maintainers:
+    - mopoke@aur
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: lazyssh
   binnames:
@@ -15,18 +27,6 @@
   categories:
     - Terminals
 - repo: aur
-  srcname: lazyssh
-  binname: lazyssh
-  visiblename: lazyssh
-  version: 0.3.0
-  origversion: 0.3.0-1
-  status: newest
-  summary: A terminal-based SSH manager inspired by lazydocker and k9s
-  maintainers:
-    - mopoke@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: lazyssh-bin
   binname: lazyssh-bin
   visiblename: lazyssh-bin
@@ -43,7 +43,7 @@
   binname: lazyssh
   visiblename: sysutils/lazyssh
   version: 0.3.0
-  origversion: 0.3.0_17
+  origversion: 0.3.0_18
   status: newest
   summary: Terminal-based interactive SSH Manager to manage your servers
   maintainers:
@@ -76,6 +76,17 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: lazyssh
+  visiblename: lazyssh
+  version: 0.3.0
+  origversion: null
+  status: newest
+  summary: Terminal-based SSH manager
+  maintainers:
+    - kristoffer.pbs@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: lazyssh
   visiblename: lazyssh
   version: 0.3.0
