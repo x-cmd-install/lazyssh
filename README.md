@@ -35,7 +35,7 @@ Total: **7,169** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,048 · **Forks**: 161 · **Open issues**: 59 · **Contributors**: 4
+- **Stars**: 4,047 · **Forks**: 161 · **Open issues**: 59 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **7,169** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 4 | 1 | 1 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 5 | 1 | 4 | 0 |
-| 360d | 2025-12-26 | 0 | 0 | 18 | 3 | 10 | 0 |
-| last720d | 2024-12-31 | 4 | 20 | 29 | 17 | 42 | 29 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 4 | 1 | 1 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 5 | 1 | 4 | 0 |
+| 360d | 2025-12-27 | 0 | 0 | 17 | 3 | 10 | 0 |
+| last720d | 2025-01-01 | 4 | 20 | 29 | 17 | 42 | 29 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for lazyssh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:44:53Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:48:31Z._
